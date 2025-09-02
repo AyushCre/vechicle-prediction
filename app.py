@@ -29,14 +29,14 @@ for col, info in features_info.items():
         # Use a descriptive key for the input widget
         input_key = f"input_{col}"
         input_data[col] = st.number_input(
-            label=col, 
+            label=col,
             value=info.get('mean', 0.0),
             key=input_key
         )
     else: # Categorical
         input_key = f"input_{col}"
         input_data[col] = st.selectbox(
-            label=col, 
+            label=col,
             options=info['options'],
             key=input_key
         )
